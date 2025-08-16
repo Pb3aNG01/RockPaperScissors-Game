@@ -1,0 +1,14 @@
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\bin\Debug\net6.0\RockPaperScissors.exe
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\bin\Debug\net6.0\RockPaperScissors.deps.json
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\bin\Debug\net6.0\RockPaperScissors.runtimeconfig.json
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\bin\Debug\net6.0\RockPaperScissors.dll
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\bin\Debug\net6.0\RockPaperScissors.pdb
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.AssemblyInfoInputs.cache
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.AssemblyInfo.cs
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.csproj.CoreCompileInputs.cache
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.dll
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\refint\RockPaperScissors.dll
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.pdb
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\RockPaperScissors.genruntimeconfig.cache
+C:\Users\PhKn1\source\repos\Personal Projects\RockPaperScissors\TicTacToe\obj\Debug\net6.0\ref\RockPaperScissors.dll
